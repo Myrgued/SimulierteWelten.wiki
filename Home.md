@@ -1,4 +1,5 @@
 ### SUMO Links  
 [How to download map data from Open Street Map](http://sumo.dlr.de/wiki/Networks/Import/OpenStreetMapDownload)  
-Direct link to the Herrenberg junction map data:  
+
+Direct link to our Herrenberg junction map data:    
 [Herrenberg junction via OSM API](http://api.openstreetmap.org/api/0.6/map?bbox=8.8682500,48.5940500,8.8709800,48.5954700)
