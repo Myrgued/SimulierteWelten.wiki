@@ -11,7 +11,7 @@
 * Female-to-male Jumper-Kabel
 * USB-Kabel Standard A-B, um Arduino und Rechner zu verbinden  
 
-Nachbau frei nach diesem Projekt: [Manual Cities](http://manual-cities.tumblr.com/#30263661848)  
+Nachbau frei nach diesem Projekt: [Manual Cities (n): Hand-made urbanism](http://manual-cities.tumblr.com/#30263661848)  
 
 
 
