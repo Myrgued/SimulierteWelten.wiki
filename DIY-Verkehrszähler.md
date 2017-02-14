@@ -10,7 +10,8 @@
 * Bernstein ABS CT582TA Gehäuse
 * Female-to-male Jumper-Kabel
 * USB-Kabel Standard A-B, um Arduino und Rechner zu verbinden  
-Klon frei nach diesem Projekt: [Manual Cities (n): Hand-made urbanism](http://manual-cities.tumblr.com/#30263661848)  
+ 
+Frei nach: [Manual Cities (n): Hand-made urbanism](http://manual-cities.tumblr.com/#30263661848)  
 
 
 
